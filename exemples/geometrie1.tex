@@ -1,0 +1,136 @@
+% geometrie1.tex --- géométrie, niveau secondaire
+% !TeX program = lualatex
+\documentclass[marges=20, taille=11]{texecole}
+\begin{document}
+
+soit h1 = <bleu marine gras section num>
+soit h2 = <bleu italique sous-section>
+
+<h1>Géométrie — niveau 1
+
+<h2>Angles
+
+L'angle géométrique s'écrit $angle(ABC)$, chapeau compris ; un seul
+point donne $angle(A)$, trois points nomment l'angle par son sommet du
+milieu. Un angle droit se lit $angle(ABC) = 90°$.
+
+<Affiche un cadre avec une bordure bleu marine, un fond bleu Alice, des coins arrondis de 2 mm et un titre {Un triangle rectangle}>{
+	Dans un triangle $ABC$ rectangle en $B$, l'angle $angle(ABC)$ est
+	l'angle droit, $angle(BAC)$ et $angle(BCA)$ les deux angles aigus.
+}
+
+<h2>Parallèles, perpendiculaires
+
+Deux droites parallèles : $(AB) parallèle (CD)$ ; perpendiculaires :
+$(AB) perpendiculaire (CD)$ ; la négation : $(AB) !parallèle (CD)$. Deux
+figures isométriques : $ABC isométrique A'B'C'$ ; semblables :
+$ABC semblable A'B'C'$.
+
+<h2>Distance, milieu
+
+La distance entre deux points est $distance(A; B)$, le milieu d'un
+segment $milieu(A; B)$.
+
+<h2>Composantes
+
+En ligne $vecteur u(3;5)$ ou en colonne $vecteur colonne u(3;5)$ ; dans
+l'espace, $vecteur v(1;2;3)$ et $vecteur colonne v(1;2;3)$.
+
+<h2>Tracer une figure
+
+L'unité vaut un centimètre ; les côtés égaux et angles droits se
+codent avec les marques, les longueurs s'affichent avec l'unité.
+
+Un triangle équilatéral de côté 5, codé et mesuré :
+
+<Trace>le triangle ABC équilatéral, de côté 5 cm, avec les marques
+
+Un losange, par côté et angle :
+
+<Trace>le losange ABEF, de côté 4 cm, d'angle 60, avec les mesures
+
+Un carré, un rectangle, un cercle et un disque :
+
+<Trace>le carré MNOP, de côté 3 cm, avec les marques
+
+<Trace>le cercle C, de centre (0;0) et de rayon 2 cm
+
+<Trace>le disque D, de centre (0;0) et de rayon 1,5 cm, en bleu ciel
+
+<h2>Figure libre, sans repère
+
+Au collège, on construit sur une figure sans coordonnées : la médiatrice,
+la bissectrice et la marque d'angle se tracent directement à partir des
+sommets, dans un bloc <<Trace>> sans repère.
+
+<Trace>{
+	le triangle ABC équilatéral, de côté 5 cm
+	la médiatrice de [AB]
+	la bissectrice de l'angle BAC
+	l'angle ABC
+}
+
+<h2>Le repère
+
+Un repère se décrit en toutes lettres, les points posés par <<Soit>>
+s'y placent d'eux-mêmes, et la médiatrice, la bissectrice ou la marque
+d'angle s'y tracent en une phrase.
+
+<Soit>les points A(1;1), B(5;3) et C(2;4)
+
+<Trace un repère où l'abscisse appartient à [-1 ; 6] et l'ordonnée à [-1 ; 5]>{
+	la droite (AB)
+	la droite (AC)
+	la médiatrice de [AB]
+	la bissectrice de l'angle BAC
+	l'angle BAC
+	le vecteur w (1;1)
+}
+
+<h2>Le cercle trigonométrique
+
+<Trace>le cercle trigonométrique, avec les valeurs
+
+<h2>La symétrie centrale, énoncée comme au collège
+
+« Soit $A$ et $B$ deux points distincts. Construis leurs symétriques
+respectifs $E$ et $F$ par rapport à l'origine. » — la distribution
+respective pose les quatre points, et les droites $(AE)$ et $(BF)$
+passent par le centre de symétrie :
+
+<Soit>les points A et B de coordonnées respectives (2 ; 1) et (3 ; -1)
+<Soit>2 points E et F de coordonnées respectives (-2 ; -1) et (-3 ; 1)
+
+<Trace un repère où l'abscisse appartient à [-4 ; 4] et l'ordonnée à [-3 ; 3]>{
+	la droite (AE)
+	la droite (BF)
+	la droite (AB)
+	la droite (EF)
+}
+
+<h2>Le repère orthogonal : des unités distinctes
+
+Pour une grandeur qui varie vite en ordonnée, on compresse l'axe :
+
+<Soit>une fonction p(x) = x^2
+
+<Représente graphiquement dans un repère orthogonal (O, i, j) pour x appartient à [-3 ; 3] et y à [-9 ; 9] avec des unités graphiques de 1,5 cm pour l'axe des abscisses et de 0,5 cm pour l'axe des ordonnées>{
+	la courbe de la fonction p
+	le point S(0 ; 0)
+}
+
+<h2>Le cercle, de centre et de rayon
+
+<Trace un repère où l'abscisse appartient à [-4 ; 4] et l'ordonnée à [-4 ; 4]>{
+	le point O(0 ; 0)
+	le cercle C, de centre (0;0) et de rayon 3
+}
+
+<h2>Géométrie dans l'espace
+
+<Trace>le solide cube, d'arête 3 cm
+
+<Trace>le solide pyramide, de base 4 cm et de hauteur 3 cm
+
+
+\end{document}
