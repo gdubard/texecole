@@ -1,0 +1,5 @@
+_texecole-cache/
+*.aux
+*.log
+*.toc
+*.out
